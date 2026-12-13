@@ -276,6 +276,6 @@ Third-party data and materials are subject to their respective licenses and term
 
 ## Author
 
-Bryan Johns, November 2026  
+Bryan Johns, December 2026  
 [bryan.johns@informedwanderer.com](mailto:bryan.johns@informedwanderer.com) | [LinkedIn](https://www.linkedin.com/in/b-johns/) | [GitHub](https://github.com/johbry17) | [Portfolio](https://informedwanderer.com)  
 — Fluent in Data. Fluent in Human.

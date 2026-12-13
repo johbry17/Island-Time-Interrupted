@@ -11,8 +11,8 @@ project:
 
 website:
   title: "Island Time, Interrupted"
-  # description: ""
-  # site-url: "https://johbry17.github.io/Island-Time-Interrupted/"
+  description: "How did tourism-dependent island economies fare when international travel collapsed? An analysis of 58 island economies examining the 2020 economic shock and recovery through 2024."
+  site-url: "https://johbry17.github.io/Island-Time-Interrupted/"
   favicon: reports/images/favicon.ico
   open-graph: true
   twitter-card: true
