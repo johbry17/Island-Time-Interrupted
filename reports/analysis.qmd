@@ -575,8 +575,6 @@ The evidence is therefore strongest on the initial shock: economies where gross 
 - [Data Dictionary](data-dictionary.qmd): Indicators, sources, definitions, coverage, and limitations.
 - [Methodology](methodology.qmd): Research design, sample construction, calculations, and reproducibility.
 
-*Analysis conducted in R `r paste(R.version$major, R.version$minor, sep = ".")`. Data retrieved November 2026.*
-
 ## Appendix
 
 ### Recovery Table
