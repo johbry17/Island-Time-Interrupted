@@ -119,7 +119,10 @@ baseline <- baseline |>
 # Figure 1: OWID visitor spending (% GDP) ranking — PRIMARY measure
 
 fig1_data <- baseline |>
-  filter(!is.na(vspend_mean_1519)) |>
+  filter(
+    in_primary_shock_sample,
+    !is.na(vspend_mean_1519)
+  ) |>
   mutate(
     thin_flag = if_else(vspend_thin_1519, "Thin (1 obs)", "Full (2-5 obs)"),
     thin_flag = factor(thin_flag, levels = c("Full (2-5 obs)", "Thin (1 obs)"))
@@ -129,7 +132,8 @@ fig1_data <- baseline |>
 
 caption_fig1 <- paste0(
   "Source: OWID / UN Tourism. International visitor spending as % of GDP; ",
-  "2015\u20132019 mean (primary baseline).\nOpen circles: thin baseline (1 obs only)."
+  "2015–2019 mean. Primary OWID shock sample (N = 29).\n",
+  "Open circle: Kiribati (1 annual observation)."
 )
 
 build_fig1 <- function(pal) {
