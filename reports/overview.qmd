@@ -20,21 +20,23 @@ library(here)
 
 ## When Tourism Stops
 
-An island economy can be connected to the rest of the world in many ways. For some, one of the most important is also among the most fragile: people getting on airplanes.
+If your economy depends on tourists, and the planes stop flying, what happens to your wallet?
 
-In 2020, international travel ground to a halt. Borders closed, flights disappeared, hotels emptied, and global tourist arrivals fell by roughly 74 percent. ^[UN Tourism, [2020: Worst Year in Tourism History with 1 Billion Fewer International Arrivals](https://www.untourism.int/news/2020-worst-year-in-tourism-history-with-1-billion-fewer-international-arrivals)]
+Many islands found out in 2020, when international travel ground to a halt. Borders closed, flights disappeared, hotels emptied, and global tourist arrivals fell by roughly 74 percent. ^[UN Tourism, [2020: Worst Year in Tourism History with 1 Billion Fewer International Arrivals](https://www.untourism.int/news/2020-worst-year-in-tourism-history-with-1-billion-fewer-international-arrivals)]
 
-The economic consequences were hardly mysterious. If a country earns a substantial share of its income from visitors arriving by air, and those visitors can no longer arrive, the outlook is not promising. No planes, no tourists, bad economic year. It hardly takes a statistical model to establish that.
+Here's a fun fact: tourism is an export. It's sometimes called an _invisible export_ because, unlike most exports, the customers come to the product. Visitors travel to a destination, spend money on locally provided services, and take the experience home with them. The memories, photographs, and occasional tchotchke are souvenirs; the money they leave behind is an export receipt.
 
-But the more interesting question is how much exposure mattered. Were the economies with the most to lose from the collapse in international travel actually the ones that lost the most? And what happened to them afterward?
+For many small island economies, that spending represents a substantial source of income, employment, and foreign exchange. When the visitors stopped coming, the effects reached well beyond hotels and airports.
 
-Tourism is more than hotels and attractions. Visitors bring foreign currency, support restaurants and shops, hire drivers and guides, and sustain businesses several steps removed from the visitor experience. Their spending circulates through local economies, supporting jobs, household incomes, and sometimes a substantial share of government revenue.
+So, entering the COVID-19 crisis, just how exposed were these economies to international tourism? Did that exposure correspond to the severity of the economic shock? And, perhaps more interestingly, did it tell us anything about how well they would recover?
 
-When visitors stopped coming, that network came under pressure.
+The first answer is not especially surprising. Economies with greater tourism exposure generally suffered deeper contractions. No planes, no tourists, bad economic year. The more interesting finding is that this initial vulnerability told us considerably less about what happened afterward.
 
 ## The Uneven Weight of Tourism
 
-Before the pandemic, international visitor spending occupied very different places in small island economies. In Aruba and the Maldives, at one extreme, it averaged roughly 60 percent of GDP. Elsewhere, like Kiribati or Cuba, it represented a small single-digit share, under 5%.
+This study examines small island economies across the Caribbean, Pacific, and AIMS regions, drawn from the list of Small Island Developing States and selected according to data availability.
+
+Before the pandemic, international visitor spending occupied very different places in these economies. In Aruba and the Maldives, at one extreme, it averaged roughly 60 percent of GDP. In others, such as Kiribati and Cuba, it represented less than 5 percent.
 
 ::: {#fig-ranking}
 ![](../output/figures/fig1_vspend_ranking_light.png){.light-content width=8.5in}
@@ -44,9 +46,9 @@ Before the pandemic, international visitor spending occupied very different plac
 **International visitor spending as a share of GDP, 2015–2019 average.** Sources: Our World in Data / UN Tourism
 :::
 
-That variation mattered. A decline in tourism is one thing when it affects a single industry. It is quite another when tourism is a major channel through which money enters and circulates through the wider economy.
+That's a remarkable difference in exposure. A decline in tourism is one thing when it affects a single industry. It is quite another when visitor spending is a major channel through which money enters and circulates through the wider economy—supporting restaurants, shops, transport operators, suppliers, workers, and households along the way.
 
-Across 29 economies in the Caribbean, Pacific, and AIMS regions, higher pre-pandemic visitor spending relative to GDP was strongly associated with a deeper economic contraction in 2020. **Each additional percentage point of visitor spending relative to GDP corresponded to approximately 0.31 percentage points lower GDP growth.** The relationship accounted for about 41 percent of the variation across the sample.
+So what happened when that spending disappeared?
 
 ::: {#fig-shock}
 ![](../output/figures/fig3_shock_scatter_light.png){.light-content width=9in}
@@ -54,21 +56,25 @@ Across 29 economies in the Caribbean, Pacific, and AIMS regions, higher pre-pand
 ![](../output/figures/fig3_shock_scatter_dark.png){.dark-content width=9in}
 
 **Pre-pandemic visitor spending (2015–2019 average) versus 2020 real GDP growth.** Sources: Our World in Data / UN Tourism; WDI NY.GDP.MKTP.KD.ZG (constant 2015 USD).
-:::
+::: 
 
-The Maldives illustrates the pattern starkly. Visitor spending there was equivalent to roughly 59 percent of GDP, and the country experienced the steepest contraction in the sample. It also has considerable statistical influence. Excluding it weakens the relationship, but does not erase it.
+Across 29 economies in the Caribbean, Pacific, and AIMS regions, higher pre-pandemic visitor spending relative to GDP was strongly associated with a deeper economic contraction in 2020.
 
-A second measure, international tourism receipts as a share of exports, produces a weaker and less consistent result. The distinction matters: measuring visitor spending against the whole economy tells a different story from measuring tourism receipts against exports alone.
+The estimated relationship is substantial: each additional percentage point of visitor spending relative to GDP corresponded to approximately 0.31 percentage points lower GDP growth. Put another way, the difference between an economy with tourism exposure of 20 percent and one at 40 percent corresponds to roughly 6.2 percentage points lower GDP growth, on average. The model accounts for about 41 percent of the variation across the sample.
 
-These findings don't establish that tourism exposure caused the contractions. The pandemic disrupted far more than international travel. Public-health restrictions, domestic economic disruption, interrupted supply chains, and uncertainty all contributed to an extraordinary global downturn. Small island economies experienced these pressures in different combinations and with different capacities to respond.
+The Maldives illustrates the pattern starkly. Visitor spending there was equivalent to roughly 59 percent of GDP, and the country experienced the steepest contraction in the sample. It also has considerable statistical influence. Excluding it weakens the estimated relationship—from about −0.31 to −0.25—but does not eliminate it.
 
-Still, the pattern is difficult to dismiss. Economies with more at stake in international visitor spending generally suffered deeper initial contractions.
+And one regression with one dataset is a starting point, not necessarily a convincing result. Does the pattern hold up if we measure tourism exposure differently? If we change the pre-pandemic period? If we remove an economy with unusual influence on the results?
+
+I tested those alternatives. Using a three-year rather than five-year baseline produces a remarkably similar result. The alternative tourism indicator—international receipts as a share of exports—also shows a negative relationship, but a weaker and less consistent one. The choice of measure matters: comparing visitor spending with the whole economy tells a different story from comparing tourism receipts with exports alone.
+
+The broad finding holds up across the main OWID sensitivity checks, though the alternative indicator provides more qualified support. These are associations, not proof that tourism exposure caused the contractions. The pandemic disrupted far more than international travel. Public-health restrictions, domestic economic disruption, interrupted supply chains, and uncertainty all contributed to an extraordinary global downturn. Small island economies experienced these pressures in different combinations and with different capacities to respond.
+
+Still, the pattern is difficult to dismiss. The economies with more at stake in international visitor spending generally suffered deeper initial contractions.
+
+The first two questions, then, have fairly straightforward answers. The third is where things get interesting.
 
 ## The Long Way Back
-
-The initial shock was abrupt. Recovery was not.
-
-As borders reopened and international travel resumed, visitors began returning. But reopening an airport is not the same as restoring an economy. Businesses had closed, borrowed, adapted, or changed hands. Workers had moved into other occupations. Governments had faced falling revenue just as public-health and economic demands were rising. The circumstances varied, but the challenge extended well beyond getting tourists back through the arrivals hall.
 
 By 2024, 21 of the 28 economies with available data had regained or exceeded their 2019 level of aggregate real GDP.
 
@@ -80,27 +86,39 @@ By 2024, 21 of the 28 economies with available data had regained or exceeded the
 **Real GDP trajectories, 2015–2025. Index: 2019 = 100.** Source: WDI NY.GDP.MKTP.KD (constant 2015 USD). 2025 figures are preliminary.
 :::
 
-That's encouraging, up to a point. Aggregate GDP measures the total size of an economy, not how comfortably its people are living. It can return to its previous level even as the population grows, employment patterns change, or the benefits of renewed activity are unevenly distributed.
+That's encouraging, at least at first glance. But aggregate GDP measures the total size of an economy, not how comfortably its people are living. An economy can return to its previous level of output while its population grows, leaving less output per person. Conversely, output per person can recover even while the total economy remains smaller.
 
 Only 20 of those 28 economies had also regained their 2019 level of real GDP per capita. Four had recovered total output without recovering output per person; three showed the reverse.
 
 Seven remained below their 2019 aggregate GDP level. Several were already experiencing significant economic difficulties before the pandemic. COVID-19 did not create every vulnerability it exposed.
 
-And here's where the story gets less tidy: pre-pandemic tourism exposure was not significantly associated with where economies stood relative to their 2019 aggregate GDP in 2024.
+And **here's where the story gets less tidy**: pre-pandemic tourism exposure was not significantly associated with where economies stood relative to their 2019 aggregate or per capita GDP in 2024.
 
-The economies that suffered the deepest initial contractions did not necessarily remain furthest behind. Exposure helps explain the scale of the shock, but tells us considerably less about the forces shaping recovery.
+::: {#fig-recovery-vs-tourism-per-capita}
+![](../output/figures/fig9_gdppc_recovery_vs_tourism_light.png){.light-content width=8.5in}
+
+![](../output/figures/fig9_gdppc_recovery_vs_tourism_dark.png){.dark-content width=8.5in}
+
+**Pre-pandemic visitor spending and 2024 real GDP per capita index (2019 = 100).** Each point represents one economy in the recovery sample with available 2024 data (N = 28). The estimated Pearson correlation is 0.10 (*p* = 0.620).
+:::
+
+The contrast with the initial shock is striking. Where the relationship between tourism exposure and the 2020 contraction was pronounced, the relationship with subsequent recovery is barely visible.
+
+The economies that suffered the deepest initial contractions did not necessarily remain furthest behind. The pandemic was a common external shock, but it landed on economies with very different underlying conditions. Some were struggling before COVID and continued to struggle afterward; others rebounded relatively quickly.
+
+Exposure helps explain the scale of the initial shock. It tells us considerably less about the forces shaping recovery.
 
 ### Getting Back Isn't the Same as Recovering
 
 Tourism presents small island economies with a complicated bargain. It can provide employment, foreign exchange, investment, and connections to international markets. It can also leave economies exposed to events originating thousands of miles away. The same connections that bring opportunity can transmit disruption.
 
-The pandemic made that vulnerability visible. It also demonstrated that recovery depends on much more than the return of visitors. Economic structure, fiscal capacity, policy choices, and the circumstances of individual places all shape what happens next.
+The pandemic made that vulnerability visible. But recovery is about more than the return of visitors. Businesses had closed or changed hands. Workers had moved into other occupations. Governments had faced extraordinary demands on public finances. And even where economic output returned, the lives and livelihoods behind those numbers may not have returned to their previous circumstances.
 
-And the numbers leave important questions unanswered. Which workers returned to tourism? Which businesses survived? How much debt accumulated? When growth returned, did its benefits reach the same people as before?
+Which workers found their way back into tourism? Which businesses survived? How much debt accumulated? And when growth returned, did its benefits reach the same people as before?
 
-These are not minor distinctions. They are the difference between an economy recovering and a society recovering.
+There is a larger question here, too. What happens when an economy recovers from a shock without changing the very structure that made it vulnerable in the first place?
 
-GDP is useful for measuring economic activity. It is less equipped to describe how people experienced its disruption or recovery. That requires looking beyond the headline numbers, toward the livelihoods, institutions, and communities behind them.
+This analysis cannot answer all of those questions. GDP is useful for measuring economic activity, but it tells us considerably less about how people experienced its disruption or recovery. The numbers can show us the scale of the shock. Understanding what it meant for the people and places involved requires looking beyond them.
 
 Getting an economy back to its previous size is not quite the same as putting it back together.
 
