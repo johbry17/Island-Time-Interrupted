@@ -28,7 +28,7 @@ Here's something that surprises people: tourism is an export. Economists call it
 
 For many small island economies, international visitors are a substantial source of income, employment, and foreign exchange. So how exposed were these economies when international travel collapsed? Did that exposure correspond to the severity of the economic shock? And, perhaps more interestingly, did it tell us anything about how well they would recover?
 
-The initial relationship is fairly intuitive: economies with more at stake in international tourism generally suffered deeper contractions. No planes, no tourists, bad economic year. It hardly takes a statistical model to see why. But that tells us considerably less about what happened afterward.
+The initial finding is fairly intuitive: economies with more at stake in international tourism generally suffered deeper contractions. No planes, no tourists, bad economic year. It hardly takes a statistical model to see why. But that tells us considerably less about what happened afterward.
 
 ## The Uneven Weight of Tourism
 
@@ -64,11 +64,11 @@ The relationship accounted for about 41 percent of the variation in GDP growth a
 
 A good way to challenge a result is to see whether it holds under different conditions. I tested three things: a second measure of tourism exposure, the influence of the Maldives, and a shorter pre-pandemic baseline.
 
-The second measure—international tourism receipts as a share of exports—generally pointed in the same direction, but the relationship was weaker and less consistent. The result is clearest when tourism exposure is measured against the economy as a whole; the alternative measure offers more qualified support.
+The second measure—international tourism receipts as a share of exports—generally pointed in the same direction, but offered weaker statistical support. The result is clearest when tourism exposure is measured against the economy as a whole; the alternative measure offers more qualified support.
 
 The Maldives also warrants a closer look. Visitor spending there was equivalent to roughly 59 percent of GDP, and the country experienced the steepest contraction in the sample. It also had considerable statistical influence. Removing it weakened the estimated relationship, but did not eliminate it: the slope fell from approximately -0.31 to -0.25. The Maldives accentuated the pattern; it didn’t create it.
 
-Finally, I tested a shorter pre-pandemic baseline, using 2017–2019 instead of 2015–2019. The main result held across the alternative baselines and samples using the visitor-spending measure.
+Finally, I tested a shorter pre-pandemic baseline, using 2017–2019 instead of 2015–2019. The negative association remained across the alternative baselines and main visitor-spending samples.
 
 These checks don't prove the result is correct, or establish that tourism exposure caused the contractions. But they do show that the pattern isn't simply an artifact of one influential economy or one choice of baseline. The pandemic disrupted far more than international travel. Public-health restrictions, domestic economic disruption, interrupted supply chains, and uncertainty all contributed to an extraordinary global downturn. Small island economies experienced these pressures in different combinations and with different capacities to respond.
 
@@ -97,12 +97,12 @@ But did the economies that were most exposed to tourism have further to go? And 
 
 ![](../output/figures/overview_04_recovery_comparison_dark.png){.dark-content width=8.5in}
 
-Aggregate and per-person recovery are not interchangeable: an economy can regain its previous total output without regaining its previous output per person. Neither shows a clear relationship with pre-pandemic tourism exposure.
+Aggregate and per-person recovery are not interchangeable: an economy can regain its previous total output without regaining its previous output per person. Neither shows a statistically significant relationship with pre-pandemic tourism exposure.
 :::
 
 Here's where the story gets less tidy: pre-pandemic tourism exposure was not significantly associated with where economies stood relative to their 2019 GDP levels in 2024. The same was true when recovery was measured using GDP per capita.
 
-The economies that suffered the deepest initial contractions did not necessarily remain furthest behind. Exposure helps explain the scale of the initial shock, but tells us considerably less about the forces shaping recovery. The pandemic landed on economies with very different underlying conditions. Some were struggling before COVID and remained behind; others rebounded relatively quickly.
+The economies that suffered the deepest initial contractions did not necessarily remain furthest behind. Exposure helps explain the scale of the initial shock, but tells us considerably less about the forces shaping recovery. The pandemic landed on economies with very different underlying conditions. Some were struggling before COVID and remained so; others rebounded relatively quickly.
 
 In other words, the economies that had the most to lose in 2020 weren't necessarily the ones furthest behind in 2024.
 
