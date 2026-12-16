@@ -407,9 +407,11 @@ model_labels <- c(
     M1 = "M1 OWID / 2015–19 / OWID",
     M2 = "M2 WDI / 2015–19 / WDI",
     M3 = "M3 OWID / 2015–19 / Common",
+    M4 = "M4 WDI / 2015–19 / Common",
     M5 = "M5 OWID / 2017–19 / OWID",
     M6 = "M6 WDI / 2017–19 / WDI",
-    M7 = "M7 OWID / 2017–19 / Common"
+    M7 = "M7 OWID / 2017–19 / Common",
+    M8 = "M8 WDI / 2017–19 / Common"
 )
 
 sens |>
@@ -418,9 +420,11 @@ sens |>
             S1 = "M1",
             S2 = "M2",
             S3 = "M3",
-            S4 = "M5",
-            S5 = "M6",
-            S6 = "M7"
+            S4 = "M4",
+            S5 = "M5",
+            S6 = "M6",
+            S7 = "M7",
+            S8 = "M8"
         )[Sensitivity])
     ) |>
     left_join(
@@ -466,9 +470,9 @@ sens |>
 
 The OWID results are highly stable. Across all four specifications, slope estimates change by no more than 0.006, R² declines only slightly, and the negative relationship remains statistically detectable (*p* < 0.001 throughout). The findings are therefore not driven by economies with sparse baseline coverage.
 
-The WDI results are less consistent. The 2015–2019 estimates change little after excluding Kiribati. In the shorter 2017–2019 window, however, the restriction removes 14 of 35 economies. R² increases from 0.097 to 0.180, and the slope becomes somewhat more negative, but Spearman's correlation changes little and the raw *p*-value remains just above 0.05 (0.055).
+The WDI results are less consistent. The 2015–2019 estimates change little, but the shorter-window results are more sensitive: M6 excludes 14 of 35 economies, with R² rising from 0.097 to 0.180, while M8 excludes three of 24, with R² falling from 0.248 to 0.180. Both restricted models converge on the same slope (-0.143), Spearman's ρ (-0.422), and raw *p*-value (0.055).
 
-That change should be interpreted cautiously: the smaller WDI sample has a different composition, reflecting substantial gaps in baseline coverage. Overall, the sensitivity analysis reinforces the consistency of the OWID results, while the WDI measure remains less conclusive and more vulnerable to coverage limitations.
+These changes should be interpreted cautiously. The smaller samples have different compositions, reflecting substantial gaps in baseline coverage. Overall, the sensitivity analysis reinforces the consistency of the OWID results, while the WDI measure remains less conclusive and more vulnerable to coverage limitations.
 
 ## Economic Recovery Through 2024
 

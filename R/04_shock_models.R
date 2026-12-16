@@ -427,6 +427,15 @@ sens_specs <- list(
   ),
   list(
     id = "S4",
+    window = "2015-19",
+    indicator = "WDI receipts",
+    sample = "Common",
+    data = common_data,
+    x = "receipts_mean_1519",
+    n_col = "receipts_n_1519"
+  ),
+  list(
+    id = "S5",
     window = "2017-19",
     indicator = "OWID vspend",
     sample = "OWID",
@@ -435,7 +444,7 @@ sens_specs <- list(
     n_col = "vspend_n_1719"
   ),
   list(
-    id = "S5",
+    id = "S6",
     window = "2017-19",
     indicator = "WDI receipts",
     sample = "WDI",
@@ -444,13 +453,22 @@ sens_specs <- list(
     n_col = "receipts_n_1719"
   ),
   list(
-    id = "S6",
+    id = "S7",
     window = "2017-19",
     indicator = "OWID vspend",
     sample = "Common",
     data = common_data,
     x = "vspend_mean_1719",
     n_col = "vspend_n_1719"
+  ),
+  list(
+    id = "S8",
+    window = "2017-19",
+    indicator = "WDI receipts",
+    sample = "Common",
+    data = common_data,
+    x = "receipts_mean_1719",
+    n_col = "receipts_n_1719"
   )
 )
 
