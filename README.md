@@ -47,7 +47,7 @@ For the best available measure of tourism dependence, the answer is yes. For the
 
 ### The 2020 shock
 
-Each additional percentage point of pre-pandemic international visitor spending as a share of GDP was associated with approximately **0.31 percentage points lower 2020 real GDP growth** (OLS, N = 29, R² ≈ 0.414, raw p < 0.001; Holm-adjusted p = 0.001). This holds across two baseline windows, two samples, and after removing the most influential observation (Maldives, Cook's D ≈ 0.39).
+Each additional percentage point of pre-pandemic international visitor spending as a share of GDP was associated with approximately **0.31 percentage points lower 2020 real GDP growth** (OLS, N = 29, R² ≈ 0.414, raw p < 0.001; Holm-adjusted p = 0.001). The negative association for the OWID visitor-spending measure persists across two baseline windows, the full and common samples, and after removing the most influential observation (the Maldives, Cook's D ≈ 0.39).
 
 The complementary indicator — WDI tourism receipts as a share of total exports — produces weaker results (R² ≈ 0.10 in the full WDI sample of 35, p ≈ 0.06). In the common 24-economy sample, the WDI indicator also produces a weaker relationship (R² = 0.233 versus 0.489 for OWID visitor spending), suggesting that the difference is not explained solely by sample composition. The choice of indicator matters substantively, not just methodologically.
 
@@ -139,7 +139,7 @@ Pre-pandemic tourism dependence was **not significantly associated** with the 20
 ![Scatterplot comparing pre-pandemic international visitor spending with the 2024 real GDP index, 2019 set to 100, light theme.](output/figures/fig8_recovery_vs_tourism_light.png#gh-light-mode-only)
 ![Scatterplot comparing pre-pandemic international visitor spending with the 2024 real GDP index, 2019 set to 100, dark theme.](output/figures/fig8_recovery_vs_tourism_dark.png#gh-dark-mode-only)
 
-*Unlike the relationship observed for the 2020 shock, pre-pandemic tourism dependence was not significantly associated with the 2024 aggregate real GDP index (Pearson r = 0.21, p = 0.275, N = 28). The severity of the initial contraction did not reliably predict where economies stood five years later.*
+*Unlike the relationship observed for the 2020 shock, pre-pandemic tourism dependence was not significantly associated with the 2024 aggregate real GDP index (Pearson r = 0.21, p = 0.275, N = 28). The contrast is telling: the economies most exposed to the initial shock did not necessarily remain furthest behind five years later.*
 
 ---
 
