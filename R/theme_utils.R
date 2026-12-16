@@ -21,8 +21,8 @@ library(ggplot2)
 
 pal_archipelago_light <- list(
   series1   = "#1a3a52",   # deep navy
-  series2   = "#2d7d8e",   # sea-glass teal
-  series3   = "#c0634a",   # muted coral
+  series2   = "#c0634a",   # muted coral
+  series3   = "#2d7d8e",   # sea-glass teal
   accent    = "#c0634a",   # same coral for highlight
   muted     = "#a0968a",   # warm grey
   reference = "#7a7368",   # muted warm
@@ -33,9 +33,9 @@ pal_archipelago_light <- list(
 )
 
 pal_archipelago_dark <- list(
-  series1   = "#5bbcc9",   # sea-glass teal
+  series1   = "#7896b5",   # muted slate blue
   series2   = "#d4845e",   # warm coral
-  series3   = "#7ab8c8",   # lighter teal
+  series3   = "#5bbcc9",   # sea-glass teal
   accent    = "#d4845e",   # coral
   muted     = "#7a7068",
   reference = "#5a5248",

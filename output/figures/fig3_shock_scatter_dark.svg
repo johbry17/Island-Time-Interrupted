@@ -43,61 +43,61 @@
 <polyline points='64.59,88.46 69.65,91.34 74.71,94.21 79.77,97.06 84.83,99.90 89.89,102.72 94.95,105.52 100.01,108.31 105.08,111.07 110.14,113.82 115.20,116.54 120.26,119.24 125.32,121.92 130.38,124.57 135.44,127.19 140.50,129.78 145.56,132.34 150.62,134.87 155.68,137.36 160.74,139.82 165.80,142.24 170.86,144.63 175.92,146.97 180.98,149.28 186.04,151.54 191.10,153.77 196.16,155.95 201.22,158.09 206.28,160.19 211.34,162.24 216.40,164.25 221.46,166.23 226.52,168.16 231.58,170.05 236.64,171.91 241.70,173.73 246.76,175.51 251.82,177.26 256.88,178.98 261.94,180.66 267.00,182.32 272.06,183.95 277.12,185.55 282.18,187.13 287.24,188.69 292.30,190.22 297.36,191.73 302.42,193.22 307.48,194.70 312.54,196.15 317.60,197.60 322.66,199.02 327.72,200.43 332.78,201.83 337.85,203.21 342.91,204.59 347.97,205.95 353.03,207.30 358.09,208.64 363.15,209.97 368.21,211.30 373.27,212.61 378.33,213.92 383.39,215.22 388.45,216.52 393.51,217.80 398.57,219.08 403.63,220.36 408.69,221.63 413.75,222.89 418.81,224.15 423.87,225.41 428.93,226.66 433.99,227.90 439.05,229.15 444.11,230.38 449.17,231.62 454.23,232.85 459.29,234.08 464.35,235.30 ' style='stroke-width: 1.49; stroke: none; stroke-linecap: butt;' />
 <polyline points='464.35,351.20 459.29,348.15 454.23,345.10 449.17,342.05 444.11,339.01 439.05,335.97 433.99,332.93 428.93,329.90 423.87,326.87 418.81,323.85 413.75,320.83 408.69,317.82 403.63,314.81 398.57,311.80 393.51,308.81 388.45,305.82 383.39,302.83 378.33,299.85 373.27,296.88 368.21,293.92 363.15,290.97 358.09,288.02 353.03,285.08 347.97,282.16 342.91,279.24 337.85,276.34 332.78,273.44 327.72,270.56 322.66,267.70 317.60,264.84 312.54,262.01 307.48,259.19 302.42,256.38 297.36,253.60 292.30,250.83 287.24,248.08 282.18,245.36 277.12,242.66 272.06,239.99 267.00,237.34 261.94,234.72 256.88,232.13 251.82,229.56 246.76,227.04 241.70,224.54 236.64,222.08 231.58,219.66 226.52,217.28 221.46,214.93 216.40,212.62 211.34,210.36 206.28,208.14 201.22,205.96 196.16,203.82 191.10,201.72 186.04,199.66 180.98,197.65 175.92,195.68 170.86,193.75 165.80,191.85 160.74,190.00 155.68,188.18 150.62,186.40 145.56,184.65 140.50,182.93 135.44,181.24 130.38,179.59 125.32,177.96 120.26,176.35 115.20,174.78 110.14,173.22 105.08,171.69 100.01,170.18 94.95,168.68 89.89,167.21 84.83,165.75 79.77,164.31 74.71,162.89 69.65,161.48 64.59,160.08 ' style='stroke-width: 1.49; stroke: none; stroke-linecap: butt;' />
 <polyline points='64.59,124.27 69.65,126.41 74.71,128.55 79.77,130.69 84.83,132.82 89.89,134.96 94.95,137.10 100.01,139.24 105.08,141.38 110.14,143.52 115.20,145.66 120.26,147.80 125.32,149.94 130.38,152.08 135.44,154.21 140.50,156.35 145.56,158.49 150.62,160.63 155.68,162.77 160.74,164.91 165.80,167.05 170.86,169.19 175.92,171.33 180.98,173.47 186.04,175.60 191.10,177.74 196.16,179.88 201.22,182.02 206.28,184.16 211.34,186.30 216.40,188.44 221.46,190.58 226.52,192.72 231.58,194.86 236.64,197.00 241.70,199.13 246.76,201.27 251.82,203.41 256.88,205.55 261.94,207.69 267.00,209.83 272.06,211.97 277.12,214.11 282.18,216.25 287.24,218.39 292.30,220.52 297.36,222.66 302.42,224.80 307.48,226.94 312.54,229.08 317.60,231.22 322.66,233.36 327.72,235.50 332.78,237.64 337.85,239.78 342.91,241.91 347.97,244.05 353.03,246.19 358.09,248.33 363.15,250.47 368.21,252.61 373.27,254.75 378.33,256.89 383.39,259.03 388.45,261.17 393.51,263.31 398.57,265.44 403.63,267.58 408.69,269.72 413.75,271.86 418.81,274.00 423.87,276.14 428.93,278.28 433.99,280.42 439.05,282.56 444.11,284.70 449.17,286.83 454.23,288.97 459.29,291.11 464.35,293.25 ' style='stroke-width: 1.49; stroke: #7A7068; stroke-linecap: butt;' />
-<circle cx='464.35' cy='310.24' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='430.93' cy='263.83' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='240.22' cy='275.00' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='111.47' cy='154.96' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='188.86' cy='250.45' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='102.08' cy='92.95' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
-<circle cx='217.12' cy='281.56' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
-<circle cx='84.89' cy='191.36' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='206.52' cy='259.90' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='167.97' cy='136.50' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='464.35' cy='310.24' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='430.93' cy='263.83' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='240.22' cy='275.00' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='111.47' cy='154.96' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='188.86' cy='250.45' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='102.08' cy='92.95' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='217.12' cy='281.56' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='84.89' cy='191.36' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='206.52' cy='259.90' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='167.97' cy='136.50' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
 <circle cx='223.87' cy='248.41' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='71.96' cy='64.70' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
+<circle cx='71.96' cy='64.70' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
 <circle cx='79.89' cy='102.89' r='3.34' style='stroke-width: 0.71; stroke: #D4845E; stroke-opacity: 0.90;' />
-<circle cx='456.98' cy='392.32' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
+<circle cx='456.98' cy='392.32' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
 <circle cx='111.31' cy='116.53' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='158.83' cy='221.08' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
+<circle cx='158.83' cy='221.08' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
 <circle cx='64.59' cy='120.14' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='87.86' cy='129.42' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='87.86' cy='129.42' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
 <circle cx='98.92' cy='122.10' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='76.81' cy='237.35' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='411.88' cy='213.03' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='367.02' cy='198.59' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7AB8C8; fill-opacity: 0.90;' />
+<circle cx='76.81' cy='237.35' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='411.88' cy='213.03' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='367.02' cy='198.59' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
 <circle cx='137.36' cy='74.63' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='82.21' cy='171.59' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='82.21' cy='171.59' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
 <circle cx='165.74' cy='118.89' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<circle cx='243.27' cy='130.23' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
-<circle cx='269.09' cy='105.94' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #5BBCC9; fill-opacity: 0.90;' />
+<circle cx='243.27' cy='130.23' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
+<circle cx='269.09' cy='105.94' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #7896B5; fill-opacity: 0.90;' />
 <circle cx='244.91' cy='143.55' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
 <circle cx='195.40' cy='119.61' r='3.34' style='stroke-width: 0.71; stroke: none; fill: #D4845E; fill-opacity: 0.90;' />
-<text x='464.35' y='305.92' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
-<text x='430.93' y='259.51' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='59.65px' lengthAdjust='spacingAndGlyphs'>Antigua &amp; Barbuda</text>
-<text x='240.22' y='270.68' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
-<text x='111.47' y='150.63' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
-<text x='188.86' y='246.12' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
-<text x='102.08' y='88.62' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
-<text x='217.12' y='277.23' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
-<text x='84.89' y='187.03' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
-<text x='206.52' y='255.57' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curaçao</text>
-<text x='167.97' y='132.18' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
+<text x='464.35' y='305.92' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
+<text x='430.93' y='259.51' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='59.65px' lengthAdjust='spacingAndGlyphs'>Antigua &amp; Barbuda</text>
+<text x='240.22' y='270.68' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
+<text x='111.47' y='150.63' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
+<text x='188.86' y='246.12' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
+<text x='102.08' y='88.62' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
+<text x='217.12' y='277.23' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
+<text x='84.89' y='187.03' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
+<text x='206.52' y='255.57' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curaçao</text>
+<text x='167.97' y='132.18' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
 <text x='223.87' y='244.08' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='9.07px' lengthAdjust='spacingAndGlyphs'>Fiji</text>
-<text x='71.96' y='60.37' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
+<text x='71.96' y='60.37' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
 <text x='79.89' y='98.56' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='21.72px' lengthAdjust='spacingAndGlyphs'>Kiribati</text>
-<text x='456.98' y='387.99' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
+<text x='456.98' y='387.99' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
 <text x='111.31' y='112.21' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='36.33px' lengthAdjust='spacingAndGlyphs'>Marshall Is.</text>
-<text x='158.83' y='216.76' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
-<text x='87.86' y='125.09' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
+<text x='158.83' y='216.76' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
+<text x='87.86' y='125.09' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
 <text x='98.92' y='117.77' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='37.52px' lengthAdjust='spacingAndGlyphs'>Solomon Is.</text>
-<text x='76.81' y='233.03' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
-<text x='411.88' y='208.70' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
-<text x='367.02' y='194.27' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
+<text x='76.81' y='233.03' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
+<text x='411.88' y='208.70' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
+<text x='367.02' y='194.27' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
 <text x='137.36' y='70.30' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='19.37px' lengthAdjust='spacingAndGlyphs'>Tonga</text>
-<text x='82.21' y='167.26' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='57.28px' lengthAdjust='spacingAndGlyphs'>Trinidad &amp; Tobago</text>
+<text x='82.21' y='167.26' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='57.28px' lengthAdjust='spacingAndGlyphs'>Trinidad &amp; Tobago</text>
 <text x='165.74' y='114.56' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='21.07px' lengthAdjust='spacingAndGlyphs'>Tuvalu</text>
-<text x='243.27' y='125.90' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
-<text x='269.09' y='101.61' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='39.36px' lengthAdjust='spacingAndGlyphs'>US Virgin Is.</text>
+<text x='243.27' y='125.90' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
+<text x='269.09' y='101.61' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='39.36px' lengthAdjust='spacingAndGlyphs'>US Virgin Is.</text>
 <text x='244.91' y='139.23' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='25.95px' lengthAdjust='spacingAndGlyphs'>Vanuatu</text>
 <text x='195.40' y='115.28' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='22.51px' lengthAdjust='spacingAndGlyphs'>Samoa</text>
 <text x='456.35' y='73.36' text-anchor='end' style='font-size: 7.40px;fill: #7A7068; font-family: "Arial";' textLength='141.67px' lengthAdjust='spacingAndGlyphs'>OLS slope: -0.308 | R² = 0.414 | p = &lt;0.001</text>
@@ -117,11 +117,11 @@
 <rect x='507.29' y='154.74' width='76.84' height='76.93' style='stroke-width: 1.07; stroke: none; fill: #132535;' />
 <text x='512.77' y='167.89' style='font-size: 9.35px; font-weight: bold;fill: #DDD8D0; font-family: "Arial";' textLength='31.67px' lengthAdjust='spacingAndGlyphs'>Region</text>
 <rect x='512.77' y='174.35' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #132535;' />
-<circle cx='521.41' cy='182.99' r='3.34' style='stroke-width: 0.71; stroke: #7AB8C8; stroke-opacity: 0.90; fill: #7AB8C8; fill-opacity: 0.90;' />
-<text x='521.41' y='199.69' text-anchor='middle' style='font-size: 7.11px;fill: #7AB8C8; font-family: "Arial";' textLength='3.95px' lengthAdjust='spacingAndGlyphs'>a</text>
+<circle cx='521.41' cy='182.99' r='3.34' style='stroke-width: 0.71; stroke: #5BBCC9; stroke-opacity: 0.90; fill: #5BBCC9; fill-opacity: 0.90;' />
+<text x='521.41' y='199.69' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='3.95px' lengthAdjust='spacingAndGlyphs'>a</text>
 <rect x='512.77' y='191.63' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #132535;' />
-<circle cx='521.41' cy='200.27' r='3.34' style='stroke-width: 0.71; stroke: #5BBCC9; stroke-opacity: 0.90; fill: #5BBCC9; fill-opacity: 0.90;' />
-<text x='521.41' y='216.97' text-anchor='middle' style='font-size: 7.11px;fill: #5BBCC9; font-family: "Arial";' textLength='3.95px' lengthAdjust='spacingAndGlyphs'>a</text>
+<circle cx='521.41' cy='200.27' r='3.34' style='stroke-width: 0.71; stroke: #7896B5; stroke-opacity: 0.90; fill: #7896B5; fill-opacity: 0.90;' />
+<text x='521.41' y='216.97' text-anchor='middle' style='font-size: 7.11px;fill: #7896B5; font-family: "Arial";' textLength='3.95px' lengthAdjust='spacingAndGlyphs'>a</text>
 <rect x='512.77' y='208.91' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #132535;' />
 <circle cx='521.41' cy='217.55' r='3.34' style='stroke-width: 0.71; stroke: #D4845E; stroke-opacity: 0.90; fill: #D4845E; fill-opacity: 0.90;' />
 <text x='521.41' y='234.25' text-anchor='middle' style='font-size: 7.11px;fill: #D4845E; font-family: "Arial";' textLength='3.95px' lengthAdjust='spacingAndGlyphs'>a</text>
