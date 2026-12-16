@@ -92,34 +92,34 @@
 <line x1='131.96' y1='277.00' x2='130.72' y2='278.20' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
 <line x1='189.06' y1='183.83' x2='188.31' y2='183.32' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
 <line x1='143.89' y1='161.01' x2='144.90' y2='161.44' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
-<text x='357.52' y='177.78' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
-<text x='312.40' y='242.57' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='24.10px' lengthAdjust='spacingAndGlyphs'>Antigua</text>
-<text x='192.47' y='171.47' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
-<text x='108.28' y='180.33' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
-<text x='138.35' y='197.16' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
-<text x='69.35' y='170.13' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
-<text x='148.55' y='178.34' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
-<text x='78.11' y='294.05' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
-<text x='167.64' y='236.13' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curacao</text>
-<text x='118.79' y='145.58' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
-<text x='160.04' y='218.59' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='9.07px' lengthAdjust='spacingAndGlyphs'>Fiji</text>
-<text x='88.03' y='99.64' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
-<text x='62.29' y='130.42' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='21.72px' lengthAdjust='spacingAndGlyphs'>Kiribati</text>
-<text x='331.60' y='154.34' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
-<text x='102.34' y='253.05' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='36.33px' lengthAdjust='spacingAndGlyphs'>Marshall Is.</text>
-<text x='128.47' y='205.62' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
-<text x='82.24' y='195.50' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='61.63px' lengthAdjust='spacingAndGlyphs'>Papua New Guinea</text>
-<text x='69.98' y='216.49' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
-<text x='70.18' y='235.82' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.52px' lengthAdjust='spacingAndGlyphs'>Solomon Is.</text>
-<text x='72.13' y='320.55' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
-<text x='298.45' y='192.37' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
-<text x='265.34' y='216.93' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
-<text x='116.76' y='232.57' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='19.37px' lengthAdjust='spacingAndGlyphs'>Tonga</text>
-<text x='64.14' y='278.34' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='25.41px' lengthAdjust='spacingAndGlyphs'>Trinidad</text>
-<text x='137.55' y='275.20' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='21.07px' lengthAdjust='spacingAndGlyphs'>Tuvalu</text>
-<text x='207.97' y='187.91' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
-<text x='177.95' y='203.32' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='25.95px' lengthAdjust='spacingAndGlyphs'>Vanuatu</text>
-<text x='130.83' y='163.22' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='22.51px' lengthAdjust='spacingAndGlyphs'>Samoa</text>
+<text x='357.52' y='177.78' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
+<text x='312.40' y='242.57' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='24.10px' lengthAdjust='spacingAndGlyphs'>Antigua</text>
+<text x='192.47' y='171.47' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
+<text x='108.28' y='180.33' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
+<text x='138.35' y='197.16' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
+<text x='69.35' y='170.13' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
+<text x='148.55' y='178.34' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
+<text x='78.11' y='294.05' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
+<text x='167.64' y='236.13' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curacao</text>
+<text x='118.79' y='145.58' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
+<text x='160.04' y='218.59' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='9.07px' lengthAdjust='spacingAndGlyphs'>Fiji</text>
+<text x='88.03' y='99.64' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
+<text x='62.29' y='130.42' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='21.72px' lengthAdjust='spacingAndGlyphs'>Kiribati</text>
+<text x='331.60' y='154.34' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
+<text x='102.34' y='253.05' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='36.33px' lengthAdjust='spacingAndGlyphs'>Marshall Is.</text>
+<text x='128.47' y='205.62' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
+<text x='82.24' y='195.50' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='61.63px' lengthAdjust='spacingAndGlyphs'>Papua New Guinea</text>
+<text x='69.98' y='216.49' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
+<text x='70.18' y='235.82' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='37.52px' lengthAdjust='spacingAndGlyphs'>Solomon Is.</text>
+<text x='72.13' y='320.55' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
+<text x='298.45' y='192.37' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
+<text x='265.34' y='216.93' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
+<text x='116.76' y='232.57' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='19.37px' lengthAdjust='spacingAndGlyphs'>Tonga</text>
+<text x='64.14' y='278.34' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='25.41px' lengthAdjust='spacingAndGlyphs'>Trinidad</text>
+<text x='137.55' y='275.20' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='21.07px' lengthAdjust='spacingAndGlyphs'>Tuvalu</text>
+<text x='207.97' y='187.91' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
+<text x='177.95' y='203.32' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='25.95px' lengthAdjust='spacingAndGlyphs'>Vanuatu</text>
+<text x='130.83' y='163.22' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='22.51px' lengthAdjust='spacingAndGlyphs'>Samoa</text>
 <text x='362.00' y='99.73' text-anchor='end' style='font-size: 8.25px;fill: #A0968A; font-family: "Arial";' textLength='46.54px' lengthAdjust='spacingAndGlyphs'>Slope = 0.10</text>
 <text x='362.00' y='110.62' text-anchor='end' style='font-size: 8.25px;fill: #A0968A; font-family: "Arial";' textLength='74.12px' lengthAdjust='spacingAndGlyphs'>r = 0.21  |  p = 0.275</text>
 </g>
@@ -195,34 +195,34 @@
 <line x1='483.53' y1='238.07' x2='483.32' y2='236.02' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
 <line x1='545.79' y1='264.56' x2='544.50' y2='263.32' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
 <line x1='508.65' y1='183.49' x2='508.07' y2='184.04' style='stroke-width: 1.07; stroke: #A0968A; stroke-opacity: 0.60;' />
-<text x='712.97' y='153.13' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
-<text x='688.27' y='257.06' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='24.10px' lengthAdjust='spacingAndGlyphs'>Antigua</text>
-<text x='559.11' y='183.51' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
-<text x='452.45' y='198.52' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
-<text x='510.05' y='206.66' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
-<text x='421.32' y='231.03' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
-<text x='554.04' y='200.92' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
-<text x='415.40' y='283.96' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
-<text x='529.90' y='248.43' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curacao</text>
-<text x='501.17' y='225.05' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
-<text x='535.75' y='227.39' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='9.07px' lengthAdjust='spacingAndGlyphs'>Fiji</text>
-<text x='433.14' y='181.93' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
-<text x='417.76' y='166.34' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='21.72px' lengthAdjust='spacingAndGlyphs'>Kiribati</text>
-<text x='707.57' y='202.67' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
-<text x='456.84' y='160.36' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='36.33px' lengthAdjust='spacingAndGlyphs'>Marshall Is.</text>
-<text x='470.39' y='208.22' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
-<text x='445.52' y='247.23' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='61.63px' lengthAdjust='spacingAndGlyphs'>Papua New Guinea</text>
-<text x='438.96' y='215.89' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
-<text x='443.96' y='315.26' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='37.52px' lengthAdjust='spacingAndGlyphs'>Solomon Is.</text>
-<text x='438.95' y='330.50' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
-<text x='653.93' y='234.56' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
-<text x='620.82' y='332.76' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
-<text x='463.44' y='231.06' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='19.37px' lengthAdjust='spacingAndGlyphs'>Tonga</text>
-<text x='431.56' y='262.52' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='25.41px' lengthAdjust='spacingAndGlyphs'>Trinidad</text>
-<text x='495.86' y='242.74' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='21.07px' lengthAdjust='spacingAndGlyphs'>Tuvalu</text>
-<text x='529.72' y='168.32' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
-<text x='551.42' y='271.45' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='25.95px' lengthAdjust='spacingAndGlyphs'>Vanuatu</text>
-<text x='514.12' y='181.69' text-anchor='middle' style='font-size: 7.11px;fill: #252320; font-family: "Arial";' textLength='22.51px' lengthAdjust='spacingAndGlyphs'>Samoa</text>
+<text x='712.97' y='153.13' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='18.96px' lengthAdjust='spacingAndGlyphs'>Aruba</text>
+<text x='688.27' y='257.06' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='24.10px' lengthAdjust='spacingAndGlyphs'>Antigua</text>
+<text x='559.11' y='183.51' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.02px' lengthAdjust='spacingAndGlyphs'>Bahamas</text>
+<text x='452.45' y='198.52' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Bermuda</text>
+<text x='510.05' y='206.66' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.43px' lengthAdjust='spacingAndGlyphs'>Barbados</text>
+<text x='421.32' y='231.03' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.84px' lengthAdjust='spacingAndGlyphs'>Comoros</text>
+<text x='554.04' y='200.92' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='37.54px' lengthAdjust='spacingAndGlyphs'>Cabo Verde</text>
+<text x='415.40' y='283.96' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='16.99px' lengthAdjust='spacingAndGlyphs'>Cuba</text>
+<text x='529.90' y='248.43' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='26.87px' lengthAdjust='spacingAndGlyphs'>Curacao</text>
+<text x='501.17' y='225.05' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='35.94px' lengthAdjust='spacingAndGlyphs'>Cayman Is.</text>
+<text x='535.75' y='227.39' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='9.07px' lengthAdjust='spacingAndGlyphs'>Fiji</text>
+<text x='433.14' y='181.93' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='46.62px' lengthAdjust='spacingAndGlyphs'>Guinea-Bissau</text>
+<text x='417.76' y='166.34' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='21.72px' lengthAdjust='spacingAndGlyphs'>Kiribati</text>
+<text x='707.57' y='202.67' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.04px' lengthAdjust='spacingAndGlyphs'>Maldives</text>
+<text x='456.84' y='160.36' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='36.33px' lengthAdjust='spacingAndGlyphs'>Marshall Is.</text>
+<text x='470.39' y='208.22' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='28.83px' lengthAdjust='spacingAndGlyphs'>Mauritius</text>
+<text x='445.52' y='247.23' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='61.63px' lengthAdjust='spacingAndGlyphs'>Papua New Guinea</text>
+<text x='438.96' y='215.89' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='37.13px' lengthAdjust='spacingAndGlyphs'>Puerto Rico</text>
+<text x='443.96' y='315.26' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='37.52px' lengthAdjust='spacingAndGlyphs'>Solomon Is.</text>
+<text x='438.95' y='330.50' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='30.41px' lengthAdjust='spacingAndGlyphs'>Suriname</text>
+<text x='653.93' y='234.56' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='40.28px' lengthAdjust='spacingAndGlyphs'>Sint Maarten</text>
+<text x='620.82' y='332.76' text-anchor='middle' style='font-size: 7.11px;fill: #2D7D8E; font-family: "Arial";' textLength='34.37px' lengthAdjust='spacingAndGlyphs'>Seychelles</text>
+<text x='463.44' y='231.06' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='19.37px' lengthAdjust='spacingAndGlyphs'>Tonga</text>
+<text x='431.56' y='262.52' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='25.41px' lengthAdjust='spacingAndGlyphs'>Trinidad</text>
+<text x='495.86' y='242.74' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='21.07px' lengthAdjust='spacingAndGlyphs'>Tuvalu</text>
+<text x='529.72' y='168.32' text-anchor='middle' style='font-size: 7.11px;fill: #1A3A52; font-family: "Arial";' textLength='34.23px' lengthAdjust='spacingAndGlyphs'>St. Vincent</text>
+<text x='551.42' y='271.45' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='25.95px' lengthAdjust='spacingAndGlyphs'>Vanuatu</text>
+<text x='514.12' y='181.69' text-anchor='middle' style='font-size: 7.11px;fill: #C0634A; font-family: "Arial";' textLength='22.51px' lengthAdjust='spacingAndGlyphs'>Samoa</text>
 <text x='717.48' y='99.73' text-anchor='end' style='font-size: 8.25px;fill: #A0968A; font-family: "Arial";' textLength='46.54px' lengthAdjust='spacingAndGlyphs'>Slope = 0.04</text>
 <text x='717.48' y='110.62' text-anchor='end' style='font-size: 8.25px;fill: #A0968A; font-family: "Arial";' textLength='74.12px' lengthAdjust='spacingAndGlyphs'>r = 0.10  |  p = 0.620</text>
 </g>

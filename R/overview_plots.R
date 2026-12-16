@@ -292,8 +292,7 @@ build_fig2 <- function(pal) {
     ) +
     geom_text_repel(
       data = fig2_data,
-      aes(label = label),
-      color = pal$text,
+      aes(label = label, color = sids_region),
       size = 2.7,
       box.padding = 0.35,
       point.padding = 0.25,
@@ -580,8 +579,7 @@ build_fig4 <- function(pal) {
     ) +
     geom_text_repel(
       data = fig4_long,
-      aes(label = label),
-      color = pal$text,
+      aes(label = label, color = sids_region),
       size = 2.5,
       box.padding = 0.35,
       point.padding = 0.25,
